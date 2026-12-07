@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricardo Palma Contigo</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header id="inicio">
+        <div class="contenedor">
+            <a class="marca" href="#inicio">Ricardo Palma Contigo</a>
+            <nav aria-label="Menú principal">
+                <a href="#citas">Mi cita</a>
+                <a href="#familia">Mi familia</a>
+                <a href="#orientacion">Orientación</a>
+            </nav>
+        </div>
+    </header>
+    <main class="contenedor">
+        <h1>Elige qué necesitas hacer</h1>
+        <p>Prototipo de práctica con datos ficticios.</p>
+
+        <section id="citas">
+            <h2>Busca tu cita</h2>
+            <form id="formulario-cita">
+                <div class="campos">
+                    <label>Fecha
+                        <input type="date" name="fecha" required>
+                    </label>
+                    <label>Horario
+                        <select name="horario" required>
+                            <option value="">Elige un horario</option>
+                            <option>9:00 a. m.</option>
+                            <option>4:00 p. m.</option>
+                        </select>
+                    </label>
+                </div>
+                <div class="tarjeta">
+                    <p><strong>Profesional:</strong> Equipo de atención de demostración</p>
+                    <p><strong>Sede:</strong> Sede principal</p>
+                    <p><strong>Costo y cobertura:</strong> Tarifa referencial de S/ 80. Consulta con tu seguro.</p>
+                </div>
+                <button type="submit">Confirmar cita</button>
+                <p id="estado-cita" role="status"></p>
+            </form>
+            <a href="#inicio">Volver al inicio</a>
+        </section>
+
+        <section id="familia">
+            <h2>Citas de mi familia</h2>
+            <form id="formulario-familia">
+                <label for="perfil">Selecciona un familiar</label>
+                <select id="perfil" required>
+                    <option value="">Elige un perfil de ejemplo</option>
+                    <option>Familiar A</option>
+                    <option>Familiar B</option>
+                </select>
+                <div class="tarjeta">
+                    <h3>Próxima cita</h3>
+                    <p id="proxima-cita">Selecciona un perfil para ver sus citas.</p>
+                    <h3>Documentos requeridos</h3>
+                    <p id="documentos">Selecciona un perfil para ver los requisitos.</p>
+                </div>
+                <button type="submit">Agendar cita</button>
+                <p id="estado-familia" role="status"></p>
+            </form>
+            <a href="#inicio">Volver al inicio</a>
+        </section>
+
+        <section id="orientacion">
+            <h2>Encuentra una especialidad</h2>
+            <div class="tarjeta">
+                <h3>Asistente de orientación</h3>
+                <p>Guía simulada para encontrar información de los servicios.</p>
+                <form id="formulario-orientacion">
+                    <label for="servicio">¿Qué servicio buscas?</label>
+                    <select id="servicio" required>
+                        <option value="">Elige una opción</option>
+                        <option>Ver especialidades</option>
+                        <option>Consultar horarios</option>
+                    </select>
+                    <button type="submit">Continuar</button>
+                </form>
+                <button id="ayuda" type="button" class="secundario">Hablar con una persona</button>
+                <p id="estado-orientacion" role="status"></p>
+            </div>
+            <a href="#inicio">Volver al inicio</a>
+        </section>
+    </main>
+    <footer>
+        <div class="contenedor">Ricardo Palma Contigo</div>
+    </footer>
+</body>
+</html>
